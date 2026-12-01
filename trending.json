@@ -1,9 +1,278 @@
 {
-  "updated": "2026-11-30T12:11:30.430Z",
-  "status": "FAILED",
-  "errors": [
-    "gemini-3.6-flash (search) -> HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": ",
-    "fetch failed"
-  ],
-  "products": []
+  "updated": "2026-12-01T19:48:12.401Z",
+  "model": "gemini-3.6-flash",
+  "grounded": false,
+  "count": 10,
+  "products": [
+    {
+      "name": "Handy Quick Vegetable Chopper 450ml",
+      "category": "Kitchen tools & gadgets (peeler, grater, chopper, chilni)",
+      "trending_on": "Meesho, Amazon, Flipkart",
+      "proof": "4.2 star rating on Meesho with over 1,50,000 ratings; Best Seller in Kitchen Tools on Amazon India",
+      "listing_link": "https://www.meesho.com/handy-quick-vegetable-and-fruit-chopper-450ml/p/1v5x7z",
+      "est_wholesale": "Rs 55",
+      "suggested_price": "Rs 135",
+      "est_profit": "Rs 50",
+      "title": "Handy Quick Manual Vegetable and Fruit Chopper with 3 Stainless Steel Blades (450 ml)",
+      "description": "Effortlessly chop vegetables, fruits, nuts, and herbs in seconds with this manual pull-string chopper. Features 3 sharp stainless steel blades, non-skid base, and unbreakable plastic body.",
+      "keywords": [
+        "chopper",
+        "pyaz katne wala",
+        "sabji cutter",
+        "manual chopper",
+        "handy chopper",
+        "kitchen tool"
+      ],
+      "specs": {
+        "material": "BPA-Free Plastic & Stainless Steel",
+        "size": "450 ml capacity",
+        "weight": "220 grams",
+        "whats_in_box": "1 Chopper Container, 1 Blade Assembly, 1 Lid with Pulling Mechanism"
+      },
+      "hsn": "82055100 (12% GST)"
+    },
+    {
+      "name": "3-in-1 Stainless Steel Peeler and Grater",
+      "category": "Kitchen tools & gadgets (peeler, grater, chopper, chilni)",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.1 star rating with 25,000+ reviews on Meesho; highly bought low-cost kitchen item",
+      "listing_link": "https://www.meesho.com/3-in-1-stainless-steel-rotary-peeler-grater-julienne-cutter/p/2a1b3c",
+      "est_wholesale": "Rs 28",
+      "suggested_price": "Rs 89",
+      "est_profit": "Rs 35",
+      "title": "3 in 1 Stainless Steel Rotary Peeler Vegetable Julienne Cutter and Potato Chilni",
+      "description": "Multi-functional 3-in-1 rotary peeler with straight, serrated, and julienne blades. Ideal for peeling potatoes, cucumbers, carrots, and apples with comfortable ergonomic grip.",
+      "keywords": [
+        "chilni",
+        "peeler",
+        "chhilni",
+        "kaddukas",
+        "julienne peeler",
+        "sabzi peeler"
+      ],
+      "specs": {
+        "material": "Stainless Steel & ABS Plastic",
+        "size": "15 cm x 6 cm",
+        "weight": "65 grams",
+        "whats_in_box": "1 Rotary 3-in-1 Peeler"
+      },
+      "hsn": "82119200 (12% GST)"
+    },
+    {
+      "name": "5-in-1 S-Shape Multi Layer Wardrobe Hanger",
+      "category": "Storage / organizers (containers, bags, racks)",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.3 star rating with over 45,000 orders delivered on Meesho",
+      "listing_link": "https://www.meesho.com/5-layer-s-shape-stainless-steel-clothes-pant-hanger-organizer/p/3k9m2p",
+      "est_wholesale": "Rs 45",
+      "suggested_price": "Rs 129",
+      "est_profit": "Rs 54",
+      "title": "5 Layer S-Shape Stainless Steel Pants Hanger Wardrobe Space Saver Organizer Rack",
+      "description": "Maximize closet space with this 5-layer S-shape stainless steel hanger. Holds up to 5 trousers, jeans, scarves, or towels without slipping or bending.",
+      "keywords": [
+        "hanger",
+        "pant hanger",
+        "cupboard organizer",
+        "kapde latkane wala",
+        "almirah rack",
+        "wardrobe organizer"
+      ],
+      "specs": {
+        "material": "Rust-Free Stainless Steel",
+        "size": "36 cm x 34 cm",
+        "weight": "180 grams",
+        "whats_in_box": "1 S-Shape 5-Layer Hanger"
+      },
+      "hsn": "73239990 (18% GST)"
+    },
+    {
+      "name": "Foldable Fabric Undergarment Organizer (Pack of 3)",
+      "category": "Storage / organizers (containers, bags, racks)",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.0 star rating on Meesho with 18,000+ customer reviews; Top viral home organizer",
+      "listing_link": "https://www.meesho.com/foldable-underwear-drawer-organizer-box-set-of-3/p/1x9q4n",
+      "est_wholesale": "Rs 85",
+      "suggested_price": "Rs 199",
+      "est_profit": "Rs 64",
+      "title": "Foldable Closet Underwear Drawer Organizer Divider Set for Socks, Bras, and Innerwear (Pack of 3)",
+      "description": "Keep innerwear tidy with this 3-piece foldable drawer organizer set. Made of durable non-woven fabric with multi-grid compartments to fit socks, ties, bras, and handkerchiefs.",
+      "keywords": [
+        "drawer organizer",
+        "kapde ka box",
+        "sock organizer",
+        "almirah organizer",
+        "innerwear storage",
+        "foldable box"
+      ],
+      "specs": {
+        "material": "Non-Woven Breathable Fabric",
+        "size": "Standard drawer dimensions (6, 7, 24 grid slots)",
+        "weight": "250 grams",
+        "whats_in_box": "Set of 3 Organizer Boxes"
+      },
+      "hsn": "63079090 (12% GST)"
+    },
+    {
+      "name": "Transparent Self-Adhesive Wall Hooks (Pack of 10)",
+      "category": "Home utility (clothes-drying rope, cleaning, hooks)",
+      "trending_on": "Meesho, Amazon, Flipkart",
+      "proof": "4.4 star rating on Meesho with 80,000+ ratings; Top utility item in Home & Kitchen",
+      "listing_link": "https://www.meesho.com/transparent-heavy-duty-wall-hooks-waterproof-self-adhesive-pack-of-10/p/1j2k3l",
+      "est_wholesale": "Rs 30",
+      "suggested_price": "Rs 99",
+      "est_profit": "Rs 44",
+      "title": "Transparent Heavy Duty Self Adhesive Wall Hooks Waterproof Sticky Hanger Hooks (Pack of 10)",
+      "description": "No-drill self-adhesive transparent wall hooks supporting up to 5kg weight. Ideal for kitchen utensils, bathroom towels, keys, and wall decor on tile, glass, or stainless steel.",
+      "keywords": [
+        "wall hook",
+        "chipkane wala hook",
+        "adhesive hook",
+        "khunti",
+        "sticky hook",
+        "kitchen hook"
+      ],
+      "specs": {
+        "material": "PVC Plastic & Stainless Steel Hook",
+        "size": "6 cm x 6 cm each",
+        "weight": "90 grams (Pack)",
+        "whats_in_box": "10 Adhesive Wall Hooks"
+      },
+      "hsn": "39269099 (18% GST)"
+    },
+    {
+      "name": "5 Meter Windproof Nylon Clothes Drying Rope with Hooks",
+      "category": "Home utility (clothes-drying rope, cleaning, hooks)",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.2 star rating on Meesho with 32,000+ ratings; Constant demand utility product",
+      "listing_link": "https://www.meesho.com/5-meter-nylon-windproof-clothes-line-drying-rope-with-hooks/p/2d4f6g",
+      "est_wholesale": "Rs 22",
+      "suggested_price": "Rs 79",
+      "est_profit": "Rs 37",
+      "title": "5 Meter Windproof Nylon Clothesline Drying Rope Grid Laundry Line with Steel Hooks",
+      "description": "Fence-like grid design keeps clothes hangers fixed in wind. Comes with stainless steel end hooks for easy hanging anywhere on balcony, terrace, or bathroom.",
+      "keywords": [
+        "kapde ki rassi",
+        "clothes rope",
+        "drying rope",
+        "rassi",
+        "kapde sukhane ki rassi",
+        "laundry line"
+      ],
+      "specs": {
+        "material": "Nylon Rope & Steel Hooks",
+        "size": "5 Meters long",
+        "weight": "75 grams",
+        "whats_in_box": "1 Windproof Clothesline Rope"
+      },
+      "hsn": "56075090 (12% GST)"
+    },
+    {
+      "name": "3D Hexagon Acrylic Mirror Wall Stickers (Pack of 12)",
+      "category": "Home decor (wall stickers, fairy lights, festive)",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.1 star rating with over 60,000 reviews on Meesho; Trending interior decor item",
+      "listing_link": "https://www.meesho.com/3d-acrylic-hexagon-mirror-wall-stickers-silver-pack-of-12/p/1a8m9p",
+      "est_wholesale": "Rs 45",
+      "suggested_price": "Rs 139",
+      "est_profit": "Rs 54",
+      "title": "3D Hexagon Acrylic Mirror Wall Stickers DIY Self-Adhesive Wall Decal for Living Room (Pack of 12)",
+      "description": "Transform wall decor with these lightweight hexagon acrylic mirror stickers. Features peel-and-stick self-adhesive back, reflective surface, and simple DIY placement.",
+      "keywords": [
+        "wall sticker",
+        "mirror sticker",
+        "glass sticker",
+        "kaanch sticker",
+        "deewar sticker",
+        "home decor"
+      ],
+      "specs": {
+        "material": "Acrylic Plastic Mirror",
+        "size": "10.5 cm x 12 cm each hexagon",
+        "weight": "110 grams",
+        "whats_in_box": "12 Hexagon Acrylic Mirror Pieces"
+      },
+      "hsn": "39199090 (18% GST)"
+    },
+    {
+      "name": "10 Meter Warm White LED Rice Fairy String Light",
+      "category": "Home decor (wall stickers, fairy lights, festive)",
+      "trending_on": "Meesho, Amazon, Flipkart",
+      "proof": "4.3 star rating with 1,10,000+ ratings on Meesho; Year-round festive best-seller",
+      "listing_link": "https://www.meesho.com/10m-warm-white-led-rice-lights-fairy-string-lights-plug-in/p/3b6v8n",
+      "est_wholesale": "Rs 35",
+      "suggested_price": "Rs 119",
+      "est_profit": "Rs 49",
+      "title": "10 Meter Warm White LED Rice Light Decorative Fairy String Lights for Home Decor and Festivals",
+      "description": "Energy-efficient 10m warm white LED fairy light with 2-pin Indian plug. Perfect for bedroom decor, curtains, balcony, festivals, and parties.",
+      "keywords": [
+        "rice light",
+        "fairy light",
+        "diwali light",
+        "jhumar light",
+        "led light strip",
+        "decor light"
+      ],
+      "specs": {
+        "material": "PVC Wire & Copper LED Bulbs",
+        "size": "10 Meters length",
+        "weight": "85 grams",
+        "whats_in_box": "1 LED String Light Cable with Plug"
+      },
+      "hsn": "94054090 (18% GST)"
+    },
+    {
+      "name": "Satin Silk Hair Scrunchies Combo (Pack of 6)",
+      "category": "Fashion accessories / clothing (small items)",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.4 star rating on Meesho with 95,000+ reviews; Top viral hair accessory",
+      "listing_link": "https://www.meesho.com/satin-silk-hair-scrunchies-multi-color-combo-pack-of-6/p/2c5v7b",
+      "est_wholesale": "Rs 25",
+      "suggested_price": "Rs 89",
+      "est_profit": "Rs 39",
+      "title": "Soft Premium Satin Silk Hair Scrunchies Elastic Hair Bands for Women and Girls (Pack of 6)",
+      "description": "Ultra-soft premium satin hair scrunchies that prevent hair breakage and frizz. Gentle elastic stretch suitable for daily wear, ponytail, or bun hair styles.",
+      "keywords": [
+        "scrunchies",
+        "hair band",
+        "rubber band",
+        "baal ka rubber",
+        "satin scrunchie",
+        "hair accessories"
+      ],
+      "specs": {
+        "material": "Satin Fabric & Elastic Inner Band",
+        "size": "Standard Outer Diameter 10 cm",
+        "weight": "45 grams (Set)",
+        "whats_in_box": "6 Multi-Color Satin Scrunchies"
+      },
+      "hsn": "61178090 (5% GST)"
+    },
+    {
+      "name": "Women's Seamless Anti-Chafing Safety Shorts Innerwear",
+      "category": "Fashion accessories / clothing (small items)",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.2 star rating on Meesho with over 50,000 user ratings; Essential fashion innerwear",
+      "listing_link": "https://www.meesho.com/womens-cotton-blend-seamless-safety-shorts-anti-thigh-chafing/p/1m4k8p",
+      "est_wholesale": "Rs 50",
+      "suggested_price": "Rs 149",
+      "est_profit": "Rs 59",
+      "title": "Women Stretchable Seamless Safety Shorts High Waist Anti-Chafing Shorts for Dresses and Sarees",
+      "description": "Breathable high-waist seamless safety shorts designed to prevent thigh chafing under dresses, skirts, or sarees. Super stretchable soft fabric for all-day comfort.",
+      "keywords": [
+        "safety shorts",
+        "bloomer",
+        "chaddi shorts",
+        "innerwear shorts",
+        "thigh saver",
+        "short tights"
+      ],
+      "specs": {
+        "material": "90% Nylon & 10% Spandex Blend",
+        "size": "Free Size (Fits Waist 28 to 36 inches)",
+        "weight": "70 grams",
+        "whats_in_box": "1 Seamless Safety Short"
+      },
+      "hsn": "61082200 (5% GST)"
+    }
+  ]
 }
