@@ -1,9 +1,268 @@
 {
-  "updated": "2026-12-04T03:33:13.864Z",
-  "status": "FAILED",
-  "errors": [
-    "gemini-3.6-flash (search) -> HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": ",
-    "gemini-3.6-flash: call ok but no products parsed. Raw start: "
-  ],
-  "products": []
+  "updated": "2026-12-05T11:03:35.250Z",
+  "model": "gemini-3.6-flash",
+  "grounded": false,
+  "count": 10,
+  "products": [
+    {
+      "name": "Handy Manual Vegetable Chopper 3 Blade",
+      "category": "Kitchen tools & gadgets",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.2 star rating with over 1,500 ratings on Meesho",
+      "listing_link": "https://www.meesho.com/handy-vegetable-chopper-3-blade/p/1v5m2a",
+      "est_wholesale": "Rs 65",
+      "suggested_price": "Rs 135",
+      "est_profit": "Rs 45",
+      "title": "High Speed Handy Manual Vegetable & Fruit Chopper 3 Stainless Steel Blades (450 ml)",
+      "description": "Effortlessly chop onions, tomatoes, garlic, and nuts in seconds with this durable 3-blade pull-string manual chopper. Easy to clean and no electricity required.",
+      "keywords": [
+        "pyaz katne wala",
+        "chopper",
+        "tamatar chopper",
+        "subji cutter",
+        "hand chopper"
+      ],
+      "specs": {
+        "material": "BPA free plastic & stainless steel blades",
+        "size": "450 ml capacity",
+        "weight": "210g",
+        "whats_in_box": "1 Chopper Container, 1 Blade Assembly, 1 Lid with Pull Cord"
+      },
+      "hsn": "3924 / GST 18%"
+    },
+    {
+      "name": "2-in-1 Stainless Steel Peeler Grater (Chilni Kaddukas)",
+      "category": "Kitchen tools & gadgets",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.1 star rating with 800+ reviews",
+      "listing_link": "https://www.meesho.com/2-in-1-stainless-steel-peeler-and-grater/p/4k9x1z",
+      "est_wholesale": "Rs 25",
+      "suggested_price": "Rs 89",
+      "est_profit": "Rs 35",
+      "title": "Dual Stainless Steel Vegetable Peeler and Cheese Julienne Grater (Chilni)",
+      "description": "Multipurpose stainless steel dual blade tool for quick peeling and fine grating of potatoes, carrots, and cucumbers.",
+      "keywords": [
+        "chilni",
+        "kaddukas",
+        "peeler",
+        "aloo chilne wala",
+        "grater"
+      ],
+      "specs": {
+        "material": "Stainless Steel",
+        "size": "17 cm x 5 cm",
+        "weight": "65g",
+        "whats_in_box": "1 Dual Peeler Grater"
+      },
+      "hsn": "8205 / GST 12%"
+    },
+    {
+      "name": "Non-Woven Fabric Saree & Clothes Storage Organizer Bags (Pack of 6)",
+      "category": "Storage / organizers",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.3 star rating with over 3,200 reviews on Meesho",
+      "listing_link": "https://www.meesho.com/saree-cover-storage-bag-pack-of-6/p/2g8f9a",
+      "est_wholesale": "Rs 140",
+      "suggested_price": "Rs 249",
+      "est_profit": "Rs 60",
+      "title": "Pack of 6 Non-Woven Saree Covers Storage Bag with Transparent Window and Zipper",
+      "description": "Keep sarees, dresses, and clothes dust-free and neatly organized with these durable non-woven zipper cover bags.",
+      "keywords": [
+        "saree cover",
+        "Kapde rakhne ka bag",
+        "wardrobe organizer",
+        "cloth bag",
+        "almirah cover"
+      ],
+      "specs": {
+        "material": "Heavy duty non-woven fabric with PVC window",
+        "size": "42 x 35 x 20 cm each",
+        "weight": "350g total",
+        "whats_in_box": "6 Saree Storage Bags"
+      },
+      "hsn": "6307 / GST 12%"
+    },
+    {
+      "name": "6-in-1 Revolving Spice Rack Set",
+      "category": "Storage / organizers",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.0 star rating with 1,100+ ratings",
+      "listing_link": "https://www.meesho.com/revolving-spice-rack-6-piece-set/p/3m2k5p",
+      "est_wholesale": "Rs 110",
+      "suggested_price": "Rs 219",
+      "est_profit": "Rs 55",
+      "title": "360 Degree Revolving 6-Piece Spice Rack Container Set for Kitchen Countertop",
+      "description": "Compact 360-degree rotating spice stand with transparent leak-proof containers for everyday kitchen spices and seasonings.",
+      "keywords": [
+        "masala dabba",
+        "spice rack",
+        "masala box",
+        "kitchen container",
+        "spices stand"
+      ],
+      "specs": {
+        "material": "Unbreakable ABS Plastic",
+        "size": "16 cm x 16 cm x 17 cm",
+        "weight": "420g",
+        "whats_in_box": "1 Rotating Stand, 6 Spice Jars"
+      },
+      "hsn": "3924 / GST 18%"
+    },
+    {
+      "name": "Self-Adhesive Heavy Duty Transparent Wall Hooks (Pack of 10)",
+      "category": "Home utility",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.4 star rating with 5,000+ customer reviews",
+      "listing_link": "https://www.meesho.com/transparent-adhesive-wall-hooks-10-pcs/p/1j7w3e",
+      "est_wholesale": "Rs 35",
+      "suggested_price": "Rs 119",
+      "est_profit": "Rs 45",
+      "title": "Strong Self Adhesive Transparent Wall Hooks Waterproof Heavy Duty (10 Pack)",
+      "description": "Nail-free wall hanging hooks suitable for kitchen utensils, bathroom towels, and keys. Holds up to 5 kg without drilling.",
+      "keywords": [
+        "wall hook",
+        "diwar khunti",
+        "sticker hook",
+        "hanging hook",
+        " बिना keel ka hook"
+      ],
+      "specs": {
+        "material": "PVC base + Stainless Steel hook",
+        "size": "6 cm x 6 cm base",
+        "weight": "80g total",
+        "whats_in_box": "10 Adhesive Wall Hooks"
+      },
+      "hsn": "3926 / GST 18%"
+    },
+    {
+      "name": "Nylon Clothesline Rope with Steel Pegs Lock (5 Meters)",
+      "category": "Home utility",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.2 star rating with 950+ ratings",
+      "listing_link": "https://www.meesho.com/nylon-clothes-drying-rope-5m/p/2x4q8r",
+      "est_wholesale": "Rs 40",
+      "suggested_price": "Rs 129",
+      "est_profit": "Rs 40",
+      "title": "Windproof Wind-Resistant Nylon Clothes Drying Rope Cable with Clips (5 Meters)",
+      "description": "5-meter heavy duty nylon clothes drying line with fence-like structure preventing clothes from sliding together in wind.",
+      "keywords": [
+        "kapde sukhane ki rassi",
+        "drying rope",
+        "kapde ki dori",
+        "clothes line",
+        "rassi"
+      ],
+      "specs": {
+        "material": "Nylon braided rope with steel hooks",
+        "size": "5 meters length",
+        "weight": "110g",
+        "whats_in_box": "1 Windproof Clothes Drying Rope"
+      },
+      "hsn": "5607 / GST 12%"
+    },
+    {
+      "name": "LED Fairy String Rice Lights (10 Meters Warm White)",
+      "category": "Home decor",
+      "trending_on": "Meesho, Amazon, Flipkart",
+      "proof": "4.3 star rating with over 4,500 reviews",
+      "listing_link": "https://www.meesho.com/led-fairy-string-rice-lights-10m/p/3t8u1v",
+      "est_wholesale": "Rs 45",
+      "suggested_price": "Rs 139",
+      "est_profit": "Rs 50",
+      "title": "10 Meter Decorative LED Rice Fairy String Lights for Home Festive Decoration (Warm White)",
+      "description": "Energy-efficient warm white rice lights perfect for bedroom decor, festivals, birthdays, and balcony decoration.",
+      "keywords": [
+        "diwali light",
+        "rice light",
+        "fairy light",
+        "sajaawat light",
+        "led light strip"
+      ],
+      "specs": {
+        "material": "Flexible copper wire with plastic LED bulbs",
+        "size": "10 meters length (40-50 LEDs)",
+        "weight": "90g",
+        "whats_in_box": "1 LED String Light with Plug"
+      },
+      "hsn": "9405 / GST 18%"
+    },
+    {
+      "name": "3D Self-Adhesive PVC Flower Wall Sticker",
+      "category": "Home decor",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.1 star rating with 2,100+ ratings",
+      "listing_link": "https://www.meesho.com/pvc-self-adhesive-wall-sticker/p/1z9m4k",
+      "est_wholesale": "Rs 55",
+      "suggested_price": "Rs 149",
+      "est_profit": "Rs 45",
+      "title": "Self Adhesive Waterproof PVC Wall Sticker for Living Room & Bedroom Decor",
+      "description": "Easy peel and stick PVC floral wall decal to instantly transform living room walls, bedrooms, or wooden doors.",
+      "keywords": [
+        "wall sticker",
+        "diwar ka sticker",
+        "home decor sticker",
+        "pvc sticker",
+        "wallpaper"
+      ],
+      "specs": {
+        "material": "Waterproof PVC Vinyl",
+        "size": "60 cm x 90 cm sheet",
+        "weight": "130g",
+        "whats_in_box": "1 Roll Wall Sticker"
+      },
+      "hsn": "3919 / GST 18%"
+    },
+    {
+      "name": "Soft Satin Fabric Hair Scrunchies (Pack of 6 Assorted Colors)",
+      "category": "Fashion accessories / clothing",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.5 star rating with 6,800+ ratings",
+      "listing_link": "https://www.meesho.com/satin-hair-scrunchies-pack-of-6/p/2p3n7w",
+      "est_wholesale": "Rs 35",
+      "suggested_price": "Rs 119",
+      "est_profit": "Rs 45",
+      "title": "Premium Satin Fabric Hair Scrunchies Elastic Rubber Bands for Women & Girls (Pack of 6)",
+      "description": "Ultra-soft silk satin scrunchies that prevent hair breakage and creasing while offering a stylish trendy look.",
+      "keywords": [
+        "scrunchies",
+        "hair band",
+        "baal ki rubber",
+        "satin scrunchy",
+        "ponytail band"
+      ],
+      "specs": {
+        "material": "Premium Silk Satin Fabric",
+        "size": "Outer diameter 10 cm",
+        "weight": "70g total",
+        "whats_in_box": "6 Multicolor Satin Scrunchies"
+      },
+      "hsn": "6117 / GST 12%"
+    },
+    {
+      "name": "Korean Style Minimalist Gold Earrings Combo Set (6 Pairs)",
+      "category": "Fashion accessories / clothing",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.2 star rating with 3,400+ customer reviews",
+      "listing_link": "https://www.meesho.com/korean-earrings-combo-set-of-6/p/4v1r9m",
+      "est_wholesale": "Rs 60",
+      "suggested_price": "Rs 169",
+      "est_profit": "Rs 55",
+      "title": "Korean Style Trendy Alloy Gold Plated Stud and Small Hoop Earrings Combo (6 Pairs Set)",
+      "description": "Lightweight, chic Korean design stud and hoop earrings combo set perfect for daily wear, college, and western outfits.",
+      "keywords": [
+        "earrings combo",
+        "korean earrings",
+        "kaan ke tops",
+        "gold earrings set",
+        "jhumka tops"
+      ],
+      "specs": {
+        "material": "Alloy with Gold Polish",
+        "size": "Small (1 to 2.5 cm)",
+        "weight": "50g total",
+        "whats_in_box": "6 Pairs of Earrings"
+      },
+      "hsn": "7117 / GST 3%"
+    }
+  ]
 }
