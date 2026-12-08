@@ -1,9 +1,278 @@
 {
-  "updated": "2026-12-07T12:02:53.680Z",
-  "status": "FAILED",
-  "errors": [
-    "gemini-3.6-flash (search) -> HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": ",
-    "gemini-3.6-flash: call ok but no products parsed. Raw start: "
-  ],
-  "products": []
+  "updated": "2026-12-08T13:36:45.551Z",
+  "model": "gemini-3.6-flash",
+  "grounded": false,
+  "count": 10,
+  "products": [
+    {
+      "name": "Handy Vegetable & Fruit Quick Chopper (500 ml)",
+      "category": "Kitchen tools & gadgets",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.2 star rating with over 1,20,000 ratings on Meesho; Best Seller in Kitchen Choppers",
+      "listing_link": "https://www.meesho.com/handy-vegetable-chopper-500ml-3-blades-quick-cutter/p/1k4xy6",
+      "est_wholesale": "Rs 65",
+      "suggested_price": "Rs 149",
+      "est_profit": "Rs 45",
+      "title": "Manual Handy Vegetable & Fruit Quick Chopper 500ml with 3 Stainless Steel Blades (Green)",
+      "description": "Effortlessly chop onions, tomatoes, garlic, and nuts in seconds without electricity. Features 3 sharp stainless steel blades, a sturdy pull string, and an anti-skid base.",
+      "keywords": [
+        "chopper",
+        "pyaaz katne wala machine",
+        "hand chopper",
+        "sabji katne ka machine",
+        "vegetable cutter",
+        "kutta machine"
+      ],
+      "specs": {
+        "material": "BPA-free Plastic & Stainless Steel",
+        "size": "500 ml capacity (12.5 x 12.5 x 9 cm)",
+        "weight": "210g",
+        "whats_in_box": "1 x 500ml Chopper Container, 1 x 3-Blade Assembly, 1 x Pull-String Lid"
+      },
+      "hsn": "39249090 (18% GST)"
+    },
+    {
+      "name": "2-in-1 Stainless Steel Peeler & Julienne Cutter",
+      "category": "Kitchen tools & gadgets",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.3 star rating with over 18,500 ratings on Meesho",
+      "listing_link": "https://www.meesho.com/2-in-1-stainless-steel-peeler-and-julienne-cutter-for-kitchen/p/2v9m10",
+      "est_wholesale": "Rs 35",
+      "suggested_price": "Rs 99",
+      "est_profit": "Rs 38",
+      "title": "2 in 1 Stainless Steel Multi-Function Vegetable Peeler and Julienne Slicer Tool",
+      "description": "Dual stainless steel blade peeler for effortless peeling and julienne shredding of carrots, cucumbers, and potatoes. Ergonomic grip handle with hanging loop.",
+      "keywords": [
+        "chilni",
+        "kaddukas",
+        "peeler",
+        "sabji chilne wala",
+        "julienne peeler",
+        "potato peeler"
+      ],
+      "specs": {
+        "material": "100% Stainless Steel",
+        "size": "18 x 5.5 cm",
+        "weight": "65g",
+        "whats_in_box": "1 x Dual Stainless Steel Peeler"
+      },
+      "hsn": "82119200 (12% GST)"
+    },
+    {
+      "name": "Foldable Non-Woven Saree & Clothes Storage Organizer Bags (Pack of 6)",
+      "category": "Storage / organizers",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.1 star rating with over 45,000 ratings on Meesho; Top Selling Wardrobe Organizer",
+      "listing_link": "https://www.meesho.com/non-woven-saree-cover-storage-bag-pack-of-6/p/3b1a8z",
+      "est_wholesale": "Rs 140",
+      "suggested_price": "Rs 249",
+      "est_profit": "Rs 55",
+      "title": "Non-Woven Saree Covers Storage Bag Set of 6 with Clear Transparent Window and Zip Closure",
+      "description": "Keep your sarees, lehengas, and heavy dresses dust-free and organized in your wardrobe. Features heavy zipper, front transparent window, and breathable non-woven fabric.",
+      "keywords": [
+        "saree cover",
+        "clothes bag",
+        "kapde rakhne ka cover",
+        "wardrobe organizer",
+        "saree organizer",
+        "almirah storage"
+      ],
+      "specs": {
+        "material": "90 GSM Heavy Non-Woven Fabric & PVC Window",
+        "size": "42 x 35 x 20 cm each",
+        "weight": "320g (pack total)",
+        "whats_in_box": "6 x Saree Storage Covers"
+      },
+      "hsn": "63079090 (12% GST)"
+    },
+    {
+      "name": "Self-Adhesive Wall-Mounted Bathroom & Kitchen Shelf Rack",
+      "category": "Storage / organizers",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.0 star rating with over 32,000 reviews on Meesho",
+      "listing_link": "https://www.meesho.com/magic-sticker-wall-mounted-bathroom-shelves-storage-rack/p/1z4h7m",
+      "est_wholesale": "Rs 55",
+      "suggested_price": "Rs 139",
+      "est_profit": "Rs 44",
+      "title": "Self Adhesive Wall Mount Storage Shelf Rack for Bathroom and Kitchen (No Drilling Required)",
+      "description": "No-drill wall storage shelf with powerful magic sticker pads. Rust-proof plastic design with bottom drainage holes for holding shampoo bottles, spices, and toiletries.",
+      "keywords": [
+        "bathroom shelf",
+        "wall rack",
+        "bina keel ka rack",
+        "kitchen stand",
+        "adhesive rack",
+        "samaan rakhne wala stand"
+      ],
+      "specs": {
+        "material": "Durable ABS Plastic",
+        "size": "26 x 11 x 7 cm",
+        "weight": "140g",
+        "whats_in_box": "1 x Storage Shelf Rack, 1 x Magic Adhesive Sticker Pad"
+      },
+      "hsn": "39249090 (18% GST)"
+    },
+    {
+      "name": "Transparent Self-Adhesive Heavy Duty Wall Hooks (Pack of 10)",
+      "category": "Home utility",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.3 star rating with over 85,000 ratings on Meesho; High Repeat Demand",
+      "listing_link": "https://www.meesho.com/transparent-heavy-duty-self-adhesive-wall-hooks-pack-of-10/p/2c9a12",
+      "est_wholesale": "Rs 40",
+      "suggested_price": "Rs 119",
+      "est_profit": "Rs 42",
+      "title": "Transparent Heavy Duty Self Adhesive Wall Hooks Waterproof Nail-Free Hangers (Pack of 10)",
+      "description": "Heavy-duty waterproof adhesive hooks for hanging clothes, keys, kitchen utensils, and bath accessories. Holds up to 5kg without damaging tile or glass walls.",
+      "keywords": [
+        "hook",
+        "wall hook",
+        "chipakne wala hook",
+        "khunti",
+        "key hanger",
+        "bina keel ka hook"
+      ],
+      "specs": {
+        "material": "PVC Plastic + Stainless Steel Hook",
+        "size": "6 x 6 cm pad",
+        "weight": "80g (10 pcs)",
+        "whats_in_box": "10 x Adhesive Wall Hooks"
+      },
+      "hsn": "39269099 (18% GST)"
+    },
+    {
+      "name": "Portable Elastic Windproof Clotheslines Rope with 12 Peg Clips",
+      "category": "Home utility",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.2 star rating with over 22,000 ratings on Meesho",
+      "listing_link": "https://www.meesho.com/elastic-travel-clothesline-drying-rope-with-12-clips/p/1m88x9",
+      "est_wholesale": "Rs 45",
+      "suggested_price": "Rs 129",
+      "est_profit": "Rs 49",
+      "title": "Portable Stretchable Elastic Laundry Clotheslines Rope with 12 Rubber Coated Peg Clips",
+      "description": "Stretchable travel clothes drying rope with built-in clips and end hooks. Windproof design stops clothes from bunching together during balcony or outdoor drying.",
+      "keywords": [
+        "kapde sukhane ki rassi",
+        "cloth rope",
+        "drying line",
+        "clip wali rassi",
+        "kapde ki rassi",
+        "laundry line"
+      ],
+      "specs": {
+        "material": "Multi-strand Elastic Rubber & Metal Clips",
+        "size": "1.8 meters (stretches up to 3.6 meters)",
+        "weight": "170g",
+        "whats_in_box": "1 x Elastic Clothesline with 12 Attached Peg Clips & 2 Hooks"
+      },
+      "hsn": "56075090 (12% GST)"
+    },
+    {
+      "name": "3D Acrylic Mirror Hexagon Wall Sticker Set (Pack of 12)",
+      "category": "Home decor",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.1 star rating with over 68,000 ratings on Meesho",
+      "listing_link": "https://www.meesho.com/3d-acrylic-hexagon-mirror-wall-stickers-pack-of-12/p/1j2u4b",
+      "est_wholesale": "Rs 50",
+      "suggested_price": "Rs 135",
+      "est_profit": "Rs 45",
+      "title": "3D Hexagon Acrylic Mirror Wall Stickers DIY Home Decor Tiles (Pack of 12, Gold/Silver)",
+      "description": "Transform your living room or bedroom with modern honeycomb acrylic mirror stickers. Lightweight, shatterproof, self-adhesive, and easy to stick on smooth painted walls.",
+      "keywords": [
+        "wall sticker",
+        "kaanch wala sticker",
+        "room decor",
+        "sheesha sticker",
+        "mirror wall sticker",
+        "ghar sajaane ka saman"
+      ],
+      "specs": {
+        "material": "Acrylic Plastic Mirror",
+        "size": "10 x 8.5 x 5 cm (each tile side 5cm)",
+        "weight": "110g",
+        "whats_in_box": "12 x Hexagon Acrylic Mirror Tiles with Adhesive Backing"
+      },
+      "hsn": "39199090 (18% GST)"
+    },
+    {
+      "name": "10-Meter Warm White LED Fairy String Rice Lights",
+      "category": "Home decor",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.2 star rating with over 95,000 ratings on Meesho; High Demand in Home Lighting",
+      "listing_link": "https://www.meesho.com/10m-warm-white-led-fairy-string-lights-plug-in/p/2t7k89",
+      "est_wholesale": "Rs 42",
+      "suggested_price": "Rs 119",
+      "est_profit": "Rs 43",
+      "title": "10 Meter Decorative Warm White LED String Fairy Rice Lights for Bedroom & Festivals",
+      "description": "Bright and flexible 10m warm white LED fairy wire lights with 2-pin plug. Perfect for bedroom decor, wall hanging photos, mandir decoration, and festive occasions.",
+      "keywords": [
+        "fairy light",
+        "diwali light",
+        "jhalaar",
+        "led light strip",
+        "rice light",
+        "sajaawat ki light"
+      ],
+      "specs": {
+        "material": "Insulated Copper Wire & Plastic Micro LEDs",
+        "size": "10 Meters length (Approx 40-50 LEDs)",
+        "weight": "90g",
+        "whats_in_box": "1 x 10 Meter LED String Light with Indian 2-Pin Plug"
+      },
+      "hsn": "94054090 (18% GST)"
+    },
+    {
+      "name": "Premium Satin Silk Hair Scrunchies Set (Pack of 12)",
+      "category": "Fashion accessories / clothing",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.4 star rating with over 54,000 ratings on Meesho",
+      "listing_link": "https://www.meesho.com/multicolor-satin-hair-scrunchies-pack-of-12/p/1p9q3w",
+      "est_wholesale": "Rs 48",
+      "suggested_price": "Rs 139",
+      "est_profit": "Rs 52",
+      "title": "Multicolor Satin Silk Elastic Hair Bands Scrunchies Ponytail Holder for Women & Girls (Pack of 12)",
+      "description": "Super soft non-damaging satin scrunchies in trending pastel and solid colors. Smooth fabric prevents hair breakage, frizz, and ponytail creases throughout the day.",
+      "keywords": [
+        "scrunchies",
+        "rubber band",
+        "baal ka rubber",
+        "hair band",
+        "satin rubberband",
+        "girl hair accessory"
+      ],
+      "specs": {
+        "material": "High grade Silk Satin Fabric & Elastic Core",
+        "size": "10 cm outer diameter (Standard medium size)",
+        "weight": "85g (pack total)",
+        "whats_in_box": "12 x Assorted Satin Hair Scrunchies"
+      },
+      "hsn": "61178090 (12% GST)"
+    },
+    {
+      "name": "Korean Aesthetic Silver Butterfly Pendant Chain Necklace",
+      "category": "Fashion accessories / clothing",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.3 star rating with over 38,000 ratings on Meesho; Top Trending Aesthetic Jewelry",
+      "listing_link": "https://www.meesho.com/korean-silver-plated-butterfly-pendant-necklace-for-women/p/3c2v90",
+      "est_wholesale": "Rs 30",
+      "suggested_price": "Rs 99",
+      "est_profit": "Rs 41",
+      "title": "Minimalist Korean Silver Plated Butterfly Pendant Chain Necklace for Girls and Women",
+      "description": "Trendy Korean style silver-toned chain featuring a delicate butterfly charm pendant. Lightweight, skin-friendly, and versatile for college wear, parties, and casual outfits.",
+      "keywords": [
+        "chain",
+        "gale ka haar",
+        "butterfly necklace",
+        "locket",
+        "korean jewellery",
+        "pendant chain"
+      ],
+      "specs": {
+        "material": "Alloy Metal with Silver Plating",
+        "size": "45 cm chain length with 5 cm adjustable extension",
+        "weight": "15g",
+        "whats_in_box": "1 x Butterfly Pendant Chain Necklace"
+      },
+      "hsn": "71171990 (3% GST)"
+    }
+  ]
 }
