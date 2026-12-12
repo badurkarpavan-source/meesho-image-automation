@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:34:38.477Z",
+  "updated": "2026-12-12T17:13:46.017Z",
   "status": "FAILED",
   "errors": [
     "gemini-3.6-flash (search) -> HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\n    \"status\": ",
