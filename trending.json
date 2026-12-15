@@ -1,9 +1,272 @@
 {
-  "updated": "2026-12-14T17:54:20.623Z",
-  "status": "FAILED",
-  "errors": [
-    "gemini-3.6-flash (search) -> HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \",\n ",
-    "gemini-3.6-flash: call ok but no products parsed. Raw start: "
-  ],
-  "products": []
+  "updated": "2026-12-15T22:00:51.081Z",
+  "model": "gemini-3.6-flash",
+  "grounded": false,
+  "count": 10,
+  "products": [
+    {
+      "name": "Handy Manual Vegetable & Fruit Chopper (450 ml)",
+      "category": "Kitchen tools & gadgets",
+      "trending_on": "Meesho, Amazon, Flipkart",
+      "proof": "4.2 star rating, over 150,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/handy-mini-plastic-chopper-450-ml/p/1k4q2u",
+      "est_wholesale": "Rs 55",
+      "suggested_price": "Rs 129",
+      "est_profit": "Rs 45",
+      "title": "Handy Manual Quick Vegetable & Fruit Chopper 450 ml with 3 Stainless Steel Blades for Kitchen",
+      "description": "Compact manual food chopper ideal for quickly chopping onions, garlic, vegetables, and nuts without electricity. Features durable stainless steel blades and easy pull-cord mechanism.",
+      "keywords": [
+        "chopper",
+        "pyaj katne wala",
+        "subji cutter",
+        "hand chopper",
+        "manual chopper",
+        "kitchen gadgets"
+      ],
+      "specs": {
+        "material": "BPA Free Plastic & Stainless Steel",
+        "size": "450 ml capacity",
+        "weight": "210g",
+        "whats_in_box": "1 Chopper Container, 1 Blade Assembly, 1 Lid with Pull Cord"
+      },
+      "hsn": "39249090 (18% GST)"
+    },
+    {
+      "name": "2-in-1 Stainless Steel Peeler Cum Grater",
+      "category": "Kitchen tools & gadgets",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.1 star rating, 45,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/stainless-steel-2-in-1-peeler-and-grater/p/2z7x9n",
+      "est_wholesale": "Rs 25",
+      "suggested_price": "Rs 89",
+      "est_profit": "Rs 40",
+      "title": "Stainless Steel 2 in 1 Vegetable Peeler and Julienne Grater Cutter tool for Kitchen",
+      "description": "Dual stainless steel blades for effortless peeling and julienne shredding of potatoes, carrots, and cucumbers. Ergonomic handle design ensures comfortable grip during preparation.",
+      "keywords": [
+        "chilni",
+        "kaddukas",
+        "peeler",
+        "subji peeler",
+        "carrot grater",
+        "aloo chilni"
+      ],
+      "specs": {
+        "material": "Stainless Steel",
+        "size": "17.5 cm x 5.5 cm",
+        "weight": "65g",
+        "whats_in_box": "1 Stainless Steel Peeler Grater"
+      },
+      "hsn": "82055100 (18% GST)"
+    },
+    {
+      "name": "Non-Woven Saree Cover Bags Set (Pack of 6)",
+      "category": "Storage / organizers",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.3 star rating, 85,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/pack-of-6-printed-non-woven-saree-covers/p/1v5m8k",
+      "est_wholesale": "Rs 90",
+      "suggested_price": "Rs 189",
+      "est_profit": "Rs 55",
+      "title": "Transparent Window Non-Woven Printed Saree Storage Cover Bags Pack of 6",
+      "description": "Keep heavy sarees, dupattas, and suits dust-free and organized with these breathable non-woven fabric covers featuring transparent front windows and zip closures.",
+      "keywords": [
+        "saree cover",
+        "kapde rakhne ka bag",
+        "wardrobe organizer",
+        "clothes storage",
+        "saree packing bag"
+      ],
+      "specs": {
+        "material": "Heavy Non-Woven Fabric with PVC Window",
+        "size": "42 cm x 35 cm",
+        "weight": "280g",
+        "whats_in_box": "6 Saree Cover Bags"
+      },
+      "hsn": "63079090 (12% GST)"
+    },
+    {
+      "name": "Foldable Undergarment Drawer Storage Organizer",
+      "category": "Storage / organizers",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.0 star rating, 32,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/foldable-underwear-storage-box-organizer/p/3b1g7p",
+      "est_wholesale": "Rs 65",
+      "suggested_price": "Rs 149",
+      "est_profit": "Rs 50",
+      "title": "Foldable Closet Undergarment Drawer Divider Storage Box for Socks Ties and Innerwear",
+      "description": "Multi-grid mesh storage organizer box designed to keep underwear, socks, scarves, and innerwear neatly sorted in wardrobe drawers. Washable and collapsible design.",
+      "keywords": [
+        "drawer organizer",
+        "undergarment organizer",
+        "socks holder",
+        "almirah organizer",
+        "kapde box"
+      ],
+      "specs": {
+        "material": "Nylon Mesh Fabric",
+        "size": "32 cm x 32 cm x 12 cm",
+        "weight": "110g",
+        "whats_in_box": "1 Organizer Box"
+      },
+      "hsn": "63079090 (12% GST)"
+    },
+    {
+      "name": "Transparent Self Adhesive Wall Hooks (Pack of 10)",
+      "category": "Home utility",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.3 star rating, 120,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/transparent-heavy-duty-wall-hooks-pack-of-10/p/1e9r3w",
+      "est_wholesale": "Rs 35",
+      "suggested_price": "Rs 119",
+      "est_profit": "Rs 55",
+      "title": "Heavy Duty Transparent Self Adhesive Wall Hooks for Kitchen Bathroom Waterproof Seamless Nails Pack of 10",
+      "description": "Drill-free heavy-duty adhesive hooks suitable for tiles, glass, and smooth walls. Holds up to 5kg weight, waterproof and oilproof for kitchen utensils and bathroom towels.",
+      "keywords": [
+        "wall hook",
+        "chipakne wala khunti",
+        "adhesive hook",
+        "kitchen hooks",
+        "drilling free hook"
+      ],
+      "specs": {
+        "material": "PVC Plastic & Stainless Steel Hook",
+        "size": "6 cm x 6 cm each",
+        "weight": "80g",
+        "whats_in_box": "10 Adhesive Wall Hooks"
+      },
+      "hsn": "39269099 (18% GST)"
+    },
+    {
+      "name": "Windproof Nylon Clothes Drying Rope with Pegs (5 Meters)",
+      "category": "Home utility",
+      "trending_on": "Meesho, Flipkart",
+      "proof": "4.2 star rating, 28,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/5m-windproof-anti-slip-clothes-drying-rope-line/p/2k8h4m",
+      "est_wholesale": "Rs 40",
+      "suggested_price": "Rs 115",
+      "est_profit": "Rs 45",
+      "title": "5 Meter Anti-Slip Windproof Nylon Clothesline Drying Rope Clothes Hanging Wire with Hooks",
+      "description": "Fence-style anti-slip drying rope with built-in position stops that prevent clothes from blowing together in windy weather. Comes with sturdy steel hooks at both ends.",
+      "keywords": [
+        "kapde sukhane ki rassi",
+        "drying rope",
+        "clothes line",
+        "rassi",
+        "balcony drying line"
+      ],
+      "specs": {
+        "material": "Nylon Mesh & Stainless Steel Hooks",
+        "size": "5 Meters length",
+        "weight": "90g",
+        "whats_in_box": "1 Clothes Drying Line (5m)"
+      },
+      "hsn": "56075040 (12% GST)"
+    },
+    {
+      "name": "Warm White LED Fairy String Lights (10 Meters)",
+      "category": "Home decor",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.4 star rating, 95,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/10m-led-warm-white-fairy-rice-lights/p/1m9k2j",
+      "est_wholesale": "Rs 45",
+      "suggested_price": "Rs 129",
+      "est_profit": "Rs 50",
+      "title": "10 Meter Decorative Warm White LED Fairy String Rice Lights for Home Festive Decoration",
+      "description": "Flexible light string with bright warm white LEDs. Perfect for bedroom wall decor, festival lighting, mandir backdrop, and celebration party decorations.",
+      "keywords": [
+        "fairy lights",
+        "diwali light",
+        "rice light",
+        "led light strip",
+        "jhumar light",
+        "ghar ki light"
+      ],
+      "specs": {
+        "material": "Copper Wire & Plastic",
+        "size": "10 Meters",
+        "weight": "120g",
+        "whats_in_box": "1 LED String Light with Plug"
+      },
+      "hsn": "94054090 (18% GST)"
+    },
+    {
+      "name": "3D Metallic Gold Butterfly Wall Stickers (Pack of 12)",
+      "category": "Home decor",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.3 star rating, 62,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/12-pcs-3d-butterfly-wall-decor-stickers-gold/p/2g5n7x",
+      "est_wholesale": "Rs 30",
+      "suggested_price": "Rs 99",
+      "est_profit": "Rs 42",
+      "title": "12 Pieces 3D Gold Metallic Butterfly Wall Decor Stickers DIY Removable Art Decals for Living Room",
+      "description": "Elegant hollow-carved 3D butterfly wall decals in shiny metallic gold finish. Easy to fold and attach to living room walls, mirrors, and kids bedroom doors.",
+      "keywords": [
+        "wall sticker",
+        "butterfly sticker",
+        "wall decor",
+        "ghar sajane ka item",
+        "3d sticker"
+      ],
+      "specs": {
+        "material": "Metallic Texture Paper/PVC",
+        "size": "Assorted sizes (8cm, 10cm, 12cm)",
+        "weight": "35g",
+        "whats_in_box": "12 Butterfly Stickers with Double-Sided Adhesive Dots"
+      },
+      "hsn": "49119990 (12% GST)"
+    },
+    {
+      "name": "Satin Silk Hair Scrunchies Rubber Bands (Pack of 6)",
+      "category": "Fashion accessories / clothing",
+      "trending_on": "Meesho, Amazon",
+      "proof": "4.5 star rating, 110,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/pack-of-6-satin-silk-hair-scrunchies/p/1p4w9q",
+      "est_wholesale": "Rs 35",
+      "suggested_price": "Rs 119",
+      "est_profit": "Rs 52",
+      "title": "Premium Soft Satin Silk Hair Scrunchies Elastic Hair Band Ties for Girls and Women Pack of 6",
+      "description": "Ultra-soft premium satin fabric hair scrunchies that prevent hair breakage and creasing. Bright pastel colors suitable for everyday wear and casual styling.",
+      "keywords": [
+        "scrunchies",
+        "hair band",
+        "silk rubber band",
+        "balon ka rubber",
+        "hair accessories",
+        "ponytail holder"
+      ],
+      "specs": {
+        "material": "Satin Fabric & Elastic Rubber",
+        "size": "Standard Outer Diameter ~10 cm",
+        "weight": "50g",
+        "whats_in_box": "6 Satin Scrunchies (Multicolor)"
+      },
+      "hsn": "61178090 (12% GST)"
+    },
+    {
+      "name": "Silicone Gel Heel Anti-Crack Socks",
+      "category": "Fashion accessories / clothing",
+      "trending_on": "Meesho, Amazon, Flipkart",
+      "proof": "4.1 star rating, 78,000+ ratings on Meesho",
+      "listing_link": "https://www.meesho.com/silicone-gel-heel-anti-crack-protector-socks/p/1w6j4k",
+      "est_wholesale": "Rs 40",
+      "suggested_price": "Rs 119",
+      "est_profit": "Rs 48",
+      "title": "Reusable Silicone Heel Support Socks Pad for Anti Crack Heel Protection and Foot Pain Relief Pair",
+      "description": "Soft stretchable silicone gel heel pad sleeves that hydrate dry, cracked heels and absorb shock while walking. Washable, breathable, and fits inside shoes easily.",
+      "keywords": [
+        "heel pad",
+        "edhi ka pad",
+        "silicone socks",
+        "foot cracked heel socks",
+        "pain relief socks"
+      ],
+      "specs": {
+        "material": "Medical Grade Silicone Gel",
+        "size": "Free Size Stretchable",
+        "weight": "75g",
+        "whats_in_box": "1 Pair (2 Pieces) Silicone Heel Socks"
+      },
+      "hsn": "90211000 (12% GST)"
+    }
+  ]
 }
